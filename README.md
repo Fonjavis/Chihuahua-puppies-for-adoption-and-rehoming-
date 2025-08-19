@@ -1,1 +1,0 @@
-# Chihuahua-puppies-for-adoption-and-rehoming-
